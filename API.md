@@ -1,134 +1,138 @@
-function debug(...args):void;
+# Functions
+
+## debug(...args):void;
  - Prints messages into the console for debugging
 
-function rand():number;
+## rand():number;
  - Returns a floating-point value between 0 (inclusive) and 1 (exclusive)
 
-function rand(max:number):number;
+## rand(max:number):number;
  - Returns an integer value between 0 (inclusive) and max (exclusive)
 
-function rand(min:number, max:number):number;
+## rand(min:number, max:number):number;
  - Returns a floating-point value between min (inclusive) and max (exclusive)
 
-function rand(min:number, max:number, ignored:any):number;
+## rand(min:number, max:number, ignored:any):number;
  - Returns an integer value between min (inclusive) and max (exclusive)
 
-function abs(value:number):number;
+## abs(value:number):number;
  - Returns the absolute value of value
 
-function floor(value:number):number;
+## floor(value:number):number;
  - Returns value rounded down to the nearest integer
 
-function round(value:number):number;
+## round(value:number):number;
  - Returns value rounded to the nearest integer
 
-function ceil(value:number):number;
+## ceil(value:number):number;
  - Returns value rounded up to the nearest integer
 
-function sqrt(value:number):number;
+## sqrt(value:number):number;
  - Returns the square root of value
 
-function cos(angle:number):number;
+## cos(angle:number):number;
  - Returns the cosine of angle, given in radians
 
-function sin(angle:number):number;
+## sin(angle:number):number;
  - Returns the sine of angle, given in radians
 
-function atan2(y:number, x:number):number;
+## atan2(y:number, x:number):number;
  - Returns the arc tangent of y/x
 
-function tan(angle:number):number;
+## tan(angle:number):number;
  - Returns the arc tangent of angle, given in radians
 
-function min(...value):number;
+## min(...value):number;
  - Returns the lowest of the given values
 
-function max(...value):number;
+## max(...value):number;
  - Returns the highest of the given values
 
-function vectorLength(...args):number;
+## vectorLength(...args):number;
  - Returns the root of the sum of each argument squared
 
-function angleDifference(angleA, angleB):number
+## angleDifference(angleA, angleB):number
  - Returns the difference between two angles given in radians
 
-function setFPS(fps:number):void;
+## setFPS(fps:number):void;
  - Sets the target framerate that the game should update at.
 
-function setPen(R:number, G:number, B:number):number;
+## setPen(R:number, G:number, B:number):number;
  - Sets the current drawing color. Returns a color.
 
-function setPen(color:number):number;
+## setPen(color:number):number;
  - Sets the current drawing color. Returns a color.
 
-function setFont(font:FontResource):void;
+## setFont(font:FontResource):void;
  - Sets the font used by the text() function.
 
-function setLED(R:number, G:number, B:number):void;
+## setLED(R:number, G:number, B:number):void;
  - Sets the LED color on supported hardware.
 
-function setTexture(texture:ImageResource):void;
+## setTexture(texture:ImageResource):void;
  - Sets the texture to be used by the image() function.
 
-function setMirrored(mirror:boolean):void;
+## setMirrored(mirror:boolean):void;
  - Sets if the following image() calls should be flipped horizontally.
 
-function setFlipped(flip:boolean):void;
+## setFlipped(flip:boolean):void;
  - Sets if the following image() calls should be flipped vertically.
 
-function setTransparent(transparent:boolean):void;
+## setTransparent(transparent:boolean):void;
  - Sets if the following image() calls should support transparency.
 
-function getWidth():number;
+## getWidth():number;
  - Returns the screen's width in pixels.
 
-function getHeight():number;
+## getHeight():number;
  - Returns the screen's height in pixels.
 
-function getWidth(image:ImageResource):number;
+## getWidth(image:ImageResource):number;
  - Returns the image's width in pixels.
 
-function getHeight(image:ImageResource):number;
+## getHeight(image:ImageResource):number;
  - Returns the image's height in pixels.
 
-function clear():void;
+## clear():void;
  - Fills the entire screen with the current pen's color.
 
-function image():void;
+## image():void;
  - Draws the active texture onto the screen at position 0, 0.
 
-function image(texture:ImageResource):void;
+## image(texture:ImageResource):void;
  - Draws texture onto the screen at position 0, 0.
 
-function image(X:number, Y:number):void;
+## image(X:number, Y:number):void;
  - Draws the active texture onto the screen at position X, Y.
 
-function image(texture:ImageResource, X:number, Y:number, rotation?:number, scale?:number):void;
+## image(texture:ImageResource, X:number, Y:number, rotation?:number, scale?:number):void;
  - Draws texture onto the screen at position X, Y.
 
-function text(message:string, x?:number, y?:number):void;
+## text(message:string, x?:number, y?:number):void;
  - Draws text onto the screen.
 
-var UP:boolean;
+# Global variables
+
+## UP:boolean;
  - True while button is pressed, false otherwise. Mapped to arrow up or I on PC.
 
-var DOWN:boolean;
+## DOWN:boolean;
  - True while button is pressed, false otherwise. Mapped to arrow down or K on PC.
 
-var LEFT:boolean;
+## LEFT:boolean;
  - True while button is pressed, false otherwise. Mapped to arrow left or J on PC.
 
-var RIGHT:boolean;
+## RIGHT:boolean;
  - True while button is pressed, false otherwise. Mapped to arrow right or L on PC.
 
-var A:boolean;
+## A:boolean;
  - True while button is pressed, false otherwise. Mapped to key A or Control on PC.
 
-var B:boolean;
+## B:boolean;
  - True while button is pressed, false otherwise. Mapped to key S or Shift on PC.
 
-var C:boolean;
+## C:boolean;
  - True while button is pressed, false otherwise. Mapped to key F or X on PC.
 
-var D:boolean;
+## D:boolean;
  - True while button is pressed, false otherwise. Mapped to key D or Z on PC.
