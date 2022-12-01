@@ -110,25 +110,25 @@ function text(message:string, x?:number, y?:number):void;
  - Draws text onto the screen.
 
 var UP:boolean;
- - True while button is pressed, false otherwise.
+ - True while button is pressed, false otherwise. Mapped to arrow up or I on PC.
 
 var DOWN:boolean;
- - True while button is pressed, false otherwise.
+ - True while button is pressed, false otherwise. Mapped to arrow down or K on PC.
 
 var LEFT:boolean;
- - True while button is pressed, false otherwise.
+ - True while button is pressed, false otherwise. Mapped to arrow left or J on PC.
 
 var RIGHT:boolean;
- - True while button is pressed, false otherwise.
+ - True while button is pressed, false otherwise. Mapped to arrow right or L on PC.
 
 var A:boolean;
- - True while button is pressed, false otherwise.
+ - True while button is pressed, false otherwise. Mapped to key A or Control on PC.
 
 var B:boolean;
- - True while button is pressed, false otherwise.
+ - True while button is pressed, false otherwise. Mapped to key S or Shift on PC.
 
 var C:boolean;
- - True while button is pressed, false otherwise.
+ - True while button is pressed, false otherwise. Mapped to key F or X on PC.
 
 var D:boolean;
- - True while button is pressed, false otherwise.
+ - True while button is pressed, false otherwise. Mapped to key D or Z on PC.
