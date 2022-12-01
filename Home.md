@@ -28,7 +28,7 @@ MicoJS, short for MIcroCOntroller JavaScript, is a language and API that support
 - LED control with setLED.
 - Game speed control not implemented yet.
 
-### 3DS:
+### 3DS
 - Planned.
 
 ### Gamebuino META
