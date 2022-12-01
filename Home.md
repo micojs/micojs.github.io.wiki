@@ -16,6 +16,11 @@ MicoJS, short for MIcroCOntroller JavaScript, is a language and API that support
 - LED control with setLED. 
 - Game speed control with setFPS.
 
+### Gamebuino META
+- 160x128, 256-color graphics. Rotation and scaling support in progress.
+- LED control not implemented yet.
+- Game speed control not implemented yet.
+
 ### Pokitto
 - 220x176, 256-color graphics. Rotation and scaling support in progress.
 - No LED.
@@ -30,8 +35,3 @@ MicoJS, short for MIcroCOntroller JavaScript, is a language and API that support
 
 ### 3DS
 - Planned.
-
-### Gamebuino META
-- 160x128, 256-color graphics. Rotation and scaling support in progress.
-- LED control not implemented yet.
-- Game speed control not implemented yet.
