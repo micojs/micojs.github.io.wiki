@@ -65,6 +65,11 @@
 
 ## setFont(font:FontResource):void;
  - Sets the font used by the text() function.
+ - The font should be one of:
+   - R.fontMini R.fontTIC806x6 R.fontZXSpec R.fontAdventurer 
+   - R.fontDonut R.fontDragon R.fontC64 R.fntC64UIGfx 
+   - R.fontMonkey R.fontKarateka R.fontKoubit R.fontRunes 
+   - R.fontTight R.fontTiny
 
 ## setLED(R:number, G:number, B:number):void;
  - Sets the LED color on supported hardware.
