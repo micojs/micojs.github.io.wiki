@@ -17,7 +17,7 @@ once. The same applies to arrays.
 ## Planned features
 
 - `for (v in someObject)` - would be pretty inefficient. We do have `for (v of someArray)`, though.
-- `import` use "include /path/to/file.js"; instead.
+- `import` use `"include /path/to/file.js";` instead.
 - `class C { property = 1; }` - Use a constructor to define properties for now. Private properties currently not supported.
 - `a = b ? c : d`
 - `a = b?.c`
