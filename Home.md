@@ -2,7 +2,7 @@ Welcome to the micojs.github.io wiki!
 
 MicoJS, short for MIcroCOntroller JavaScript, is a language and API that supports multiple mcu-based platforms.
 
-# The current status for each platform is thus:
+# Current status for each platform
 
 ## Available platforms:
 
