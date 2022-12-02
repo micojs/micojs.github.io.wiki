@@ -1,5 +1,95 @@
 MicoJS is a growing subset of JavaScript.
 
+# Supported features
+
+## Variables
+Declare mutable variables with `let`, constants with `const`. Old-style `var` is also supported.
+
+```js
+let x = 1, y;
+var z = x;
+const w = 42;
+```
+
+## Functions
+Functions can be declared in the following ways:
+
+```js
+
+function A(arg){
+  return arg + 1;
+}
+
+const B = (arg) => {
+  return arg + 1;
+};
+
+const C = arg => arg + 1;
+
+```
+
+Note that functions can be declared inside other functions, and that they can capture external variables like in standard JS:
+
+```js
+function getAdder(X) {
+  return Y => Y + X;
+}
+const add5 = getAdder(5);
+debug("10 + 5 = ", add5(10));
+```
+
+## Classes
+
+This is the recommended syntax for declaring classes:
+
+```js
+class C {
+  constructor(arg) {
+    this.property = arg;
+  }
+}
+```
+
+The old style should be avoided.
+
+## Flow control
+
+Except for `for (key in object) {...}`, use standard JS syntax:
+
+```js
+if (expr) {
+  debug(expr, "is true");
+} else if (expr2)
+  debug(expr2, "is true");
+else debug("all false");
+
+let arr = new Array(5); // create an array with 5 elements
+
+for (let i = 0; i < arr.length; ++i) // C-style for
+  arr[i] = i * 2;
+
+for (let value of arr)
+  debug(value); // prints 0, 2, 4, 6, 8, 10
+
+label: for(let i = 0; i < 100; ++i) {
+  for (let j = 0; j < 100; ++j) {
+    if (i == 3 && j == 7)
+      break label; // break out of external for
+    if (j == 10)
+      break; // break out of internal for
+  }
+}
+
+while (expr) { // loop until expr is not true
+  debug(expr, "is still true");
+}
+
+do {
+  debug("doing");
+} while (expr);
+
+```
+
 # Unsupported features
 
 While the goal is to support as much of standard JS as possible, the priority is lower for features
