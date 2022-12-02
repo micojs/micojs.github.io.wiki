@@ -22,9 +22,9 @@ MicoJS, short for MIcroCOntroller JavaScript, is a language and API that support
 - Game speed control with setFPS.
 
 ### Pokitto
-- 220x176, 256-color graphics. Rotation and scaling support in progress.
+- 220x176, 256-color graphics with sprite rotation and scaling support.
 - No LED.
-- Limited game speed control with setFPS.
+- Game speed control with setFPS.
 
 ## Coming soon platforms:
 
