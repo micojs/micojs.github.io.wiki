@@ -17,7 +17,7 @@ MicoJS, short for MIcroCOntroller JavaScript, is a language and API that support
 - Game speed control with setFPS.
 
 ### Gamebuino META
-- 160x128, 256-color graphics. Rotation and scaling support in progress.
+- 160x128, 256-color graphics with sprite rotation and scaling support.
 - LED control not implemented yet.
 - Game speed control with setFPS.
 
