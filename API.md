@@ -74,6 +74,9 @@
 ## setLED(R:number, G:number, B:number):void;
  - Sets the LED color on supported hardware.
 
+## rect(x:number, y:number, width:number, height:number):void;
+ - Fills a rectangle on the screen using the current pen color.
+
 ## setTexture(texture:ImageResource):void;
  - Sets the texture to be used by the image() function.
 
