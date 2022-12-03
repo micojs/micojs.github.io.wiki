@@ -126,6 +126,7 @@ once. The same applies to arrays.
 - `class C { property = 1; }` - Use a constructor to define properties for now. Private properties currently not supported.
 - `a = b ? c : d`
 - `a = b?.c`
+- `switch(value)`
 
 ## Won't Do
 
