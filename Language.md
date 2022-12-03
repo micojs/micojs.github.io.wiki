@@ -90,6 +90,21 @@ do {
 
 ```
 
+## Including files
+
+While the ES6 `import something from './file.js';` syntax isn't supported yet, it is possible for
+one file to include another:
+
+In "/source/Random.js":
+```js
+function getRandomNumber() {return 5;}
+```
+In "/source/Main.js":
+```js
+"include /source/Random.js";
+debug(getRandomNumber());
+```
+
 # Unsupported features
 
 While the goal is to support as much of standard JS as possible, the priority is lower for features
