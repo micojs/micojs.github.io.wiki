@@ -6,6 +6,11 @@ MicoJS, short for MIcroCOntroller JavaScript, is a language and API that support
 
 ## Available platforms:
 
+### 32Blit (new platform, might not be very stable)
+- 320x240, 256-color graphics with sprite rotation and scaling support.
+- LED control with setLED.
+- Game speed control with setFPS.
+
 ### Browser
 - High-resolution 256-color graphics with sprite rotation and scaling support. 
 - No LED.
@@ -27,11 +32,6 @@ MicoJS, short for MIcroCOntroller JavaScript, is a language and API that support
 - Game speed control with setFPS.
 
 ## Coming soon platforms:
-
-### 32Blit
-- 320x240, 256-color graphics. Rotation and scaling support in progress.
-- LED control with setLED.
-- Game speed control not implemented yet.
 
 ### 3DS
 - Planned.
