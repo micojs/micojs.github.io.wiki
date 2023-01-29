@@ -3,6 +3,9 @@
 ## debug(...args):void;
  - Prints messages into the console for debugging
 
+## getTime():number;
+ - Returns a timestamp in milliseconds
+
 ## rand():number;
  - Returns a floating-point value between 0 (inclusive) and 1 (exclusive)
 
