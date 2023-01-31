@@ -1,72 +1,72 @@
 # Functions
 
-## debug(...args):void;
+## `debug(...args):void;`
  - Prints messages into the console for debugging
 
-## getTime():number;
+## `getTime():number;`
  - Returns a timestamp in milliseconds
 
-## rand():number;
+## `rand():number;`
  - Returns a floating-point value between 0 (inclusive) and 1 (exclusive)
 
-## rand(max:number):number;
+## `rand(max:number):number;`
  - Returns an integer value between 0 (inclusive) and max (exclusive)
 
-## rand(min:number, max:number):number;
+## `rand(min:number, max:number):number;`
  - Returns a floating-point value between min (inclusive) and max (exclusive)
 
-## rand(min:number, max:number, ignored:any):number;
+## `rand(min:number, max:number, ignored:any):number;`
  - Returns an integer value between min (inclusive) and max (exclusive)
 
-## abs(value:number):number;
+## `abs(value:number):number;`
  - Returns the absolute value of value
 
-## floor(value:number):number;
+## `floor(value:number):number;`
  - Returns value rounded down to the nearest integer
 
-## round(value:number):number;
+## `round(value:number):number;`
  - Returns value rounded to the nearest integer
 
-## ceil(value:number):number;
+## `ceil(value:number):number;`
  - Returns value rounded up to the nearest integer
 
-## sqrt(value:number):number;
+## `sqrt(value:number):number;`
  - Returns the square root of value
 
-## cos(angle:number):number;
+## `cos(angle:number):number;`
  - Returns the cosine of angle, given in radians
 
-## sin(angle:number):number;
+## `sin(angle:number):number;`
  - Returns the sine of angle, given in radians
 
-## atan2(y:number, x:number):number;
+## `atan2(y:number, x:number):number;`
  - Returns the arc tangent of y/x
 
-## tan(angle:number):number;
+## `tan(angle:number):number;`
  - Returns the arc tangent of angle, given in radians
 
-## min(...value):number;
+## `min(...value):number;`
  - Returns the lowest of the given values
 
-## max(...value):number;
+## `max(...value):number;`
  - Returns the highest of the given values
 
-## vectorLength(...args):number;
+## `vectorLength(...args):number;`
  - Returns the root of the sum of each argument squared
 
-## angleDifference(angleA, angleB):number
+## `angleDifference(angleA, angleB):number`
  - Returns the difference between two angles given in radians
 
-## setFPS(fps:number):void;
+## `setFPS(fps:number):void;`
  - Sets the target framerate that the game should update at.
 
-## setPen(R:number, G:number, B:number):number;
+## `setPen(R:number, G:number, B:number):number;`
  - Sets the current drawing color. Returns a color.
 
-## setPen(color:number):number;
+## `setPen(color:number):number;`
  - Sets the current drawing color. Returns a color.
 
-## setFont(font:FontResource):void;
+## `setFont(font:FontResource):void;`
  - Sets the font used by the text() function.
  - The font should be one of:
    - R.fontMini R.fontTIC806x6 R.fontZXSpec R.fontAdventurer 
@@ -74,76 +74,85 @@
    - R.fontMonkey R.fontKarateka R.fontKoubit R.fontRunes 
    - R.fontTight R.fontTiny
 
-## setLED(R:number, G:number, B:number):void;
+## `setLED(R:number, G:number, B:number):void;`
  - Sets the LED color on supported hardware.
 
-## rect(x:number, y:number, width:number, height:number):void;
+## `rect(x:number, y:number, width:number, height:number):void;`
  - Fills a rectangle on the screen using the current pen color.
 
-## setTexture(texture:ImageResource):void;
+## `setTexture(texture:ImageResource):void;`
  - Sets the texture to be used by the image() function.
 
-## setMirrored(mirror:boolean):void;
+## `setMirrored(mirror:boolean):void;`
  - Sets if the following image() calls should be flipped horizontally.
 
-## setFlipped(flip:boolean):void;
+## `setFlipped(flip:boolean):void;`
  - Sets if the following image() calls should be flipped vertically.
 
-## setTransparent(transparent:boolean):void;
+## `setTransparent(transparent:boolean):void;`
  - Sets if the following image() calls should support transparency.
 
-## getWidth():number;
+## `getWidth():number;`
  - Returns the screen's width in pixels.
 
-## getHeight():number;
+## `getHeight():number;`
  - Returns the screen's height in pixels.
 
-## getWidth(image:ImageResource):number;
+## `getWidth(image:ImageResource):number;`
  - Returns the image's width in pixels.
 
-## getHeight(image:ImageResource):number;
+## `getHeight(image:ImageResource):number;`
  - Returns the image's height in pixels.
 
-## clear():void;
+## `clear():void;`
  - Fills the entire screen with the current pen's color.
 
-## image():void;
+## `image():void;`
  - Draws the active texture onto the screen at position 0, 0.
 
-## image(texture:ImageResource):void;
+## `image(texture:ImageResource):void;`
  - Draws texture onto the screen at position 0, 0.
 
-## image(X:number, Y:number):void;
+## `image(X:number, Y:number):void;`
  - Draws the active texture onto the screen at position X, Y.
 
-## image(texture:ImageResource, X:number, Y:number, rotation?:number, scale?:number):void;
+## `image(texture:ImageResource, X:number, Y:number, rotation?:number, scale?:number):void;`
  - Draws texture onto the screen at position X, Y.
 
-## text(message:string, x?:number, y?:number):void;
+## `text(message:string, x?:number, y?:number):void;`
  - Draws text onto the screen.
 
 # Global variables
 
-## UP:boolean;
+## `UP:boolean;`
  - True while button is pressed, false otherwise. Mapped to arrow up or I on PC.
 
-## DOWN:boolean;
+## `DOWN:boolean;`
  - True while button is pressed, false otherwise. Mapped to arrow down or K on PC.
 
-## LEFT:boolean;
+## `LEFT:boolean;`
  - True while button is pressed, false otherwise. Mapped to arrow left or J on PC.
 
-## RIGHT:boolean;
+## `RIGHT:boolean;`
  - True while button is pressed, false otherwise. Mapped to arrow right or L on PC.
 
-## A:boolean;
+## `A:boolean;`
  - True while button is pressed, false otherwise. Mapped to key A or Control on PC.
 
-## B:boolean;
+## `B:boolean;`
  - True while button is pressed, false otherwise. Mapped to key S or Shift on PC.
 
-## C:boolean;
+## `C:boolean;`
  - True while button is pressed, false otherwise. Mapped to key F or X on PC.
 
-## D:boolean;
+## `D:boolean;`
  - True while button is pressed, false otherwise. Mapped to key D or Z on PC.
+
+## `PI:number;`
+ - Constant value of PI
+
+## `HALF_PI:number;`
+ - Constant value of PI divided by two
+
+## `TWO_PI:number;`
+ - Constant value of PI multiplied by two
