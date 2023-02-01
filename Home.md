@@ -6,7 +6,12 @@ MicoJS, short for MIcroCOntroller JavaScript, is a language and API that support
 
 ## Available platforms:
 
-### 32Blit (new platform, might not be very stable)
+### PicoSystem (new platform, needs optimization, might not be very stable)
+- 240x240, 256-color graphics with sprite rotation and scaling support.
+- LED control with setLED.
+- Game speed control with setFPS.
+
+### 32Blit (new platform, needs optimization, might not be very stable)
 - 320x240, 256-color graphics with sprite rotation and scaling support.
 - LED control with setLED.
 - Game speed control with setFPS.
