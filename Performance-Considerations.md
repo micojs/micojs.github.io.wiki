@@ -70,6 +70,8 @@ This has a few important implications.
 
 - since each `text`/`rect`/`image` call adds a command to the list, it is better to have fewer but larger commands (think concatenating your strings together and calling `text` once) than multiple smaller ones (calling `text` multiple times).
 
+- This is the reason why there isn't a `pixel` function. Not only would it be uselessly slow, it would likely run out of memory easily.
+
 ## `setPen`
 
 When called with three arguments, the setPen function searches the palette for the closest color to the one provided.
