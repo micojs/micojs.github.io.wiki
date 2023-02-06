@@ -115,13 +115,29 @@ Note that browsers currently ignore this pragma and compile everything, regardle
 
 {"ifeq platform blit";
  "include /src/blit.js";
- debug("Running on 32Blit or browser");
+ debug("Running on 32Blit");
+}
+
+{"ifeq platform pico";
+ "include /src/pico.js";
+ debug("Running on PicoSystem");
 }
 
 {"ifeq platform pokitto";
  "include /src/pokitto.js";
- debug("Running on Pokitto or browser");
+ debug("Running on Pokitto");
 }
+
+{"ifeq platform meta";
+ "include /src/meta.js";
+ debug("Running on Gamebuino Meta");
+}
+
+{"ifeq platform espboy";
+ "include /src/espboy.js";
+ debug("Running on ESPboy");
+}
+
 ```
 
 ### `include /full/path/to/file.js`
