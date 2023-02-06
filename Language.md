@@ -90,7 +90,41 @@ do {
 
 ```
 
-## Including files
+## Pragmas
+
+Pragmas are strings that would appear to have no effect on a program, but can be used to configure the build system or compiler. 
+The syntax is based on standard JS's "use strict".
+
+### `set [flag] [value]`
+
+Sets the value of a single flag. The value should not contain spaces.
+`"set version v0.0.1";`
+
+### `push [flag] [value1 value2 value3 ...]`
+
+Similar to set, but accepts multiple values, appending them to a flag.
+`"push title Game Title";`
+
+### `ifeq [flag] [value]` and `ifneq [flag] [value]`
+
+Check a flag's value to define if a block should be compiled or not.
+Note that browsers currently ignore this pragma and compile everything, regardless of the flags' values.
+
+```js
+// platform is defined in std.js
+
+{"ifeq platform blit";
+ "include /src/blit.js";
+ debug("Running on 32Blit or browser");
+}
+
+{"ifeq platform pokitto";
+ "include /src/pokitto.js";
+ debug("Running on Pokitto or browser");
+}
+```
+
+### `include /full/path/to/file.js`
 
 While the ES6 `import something from './file.js';` syntax isn't supported yet, it is possible for
 one file to include another:
