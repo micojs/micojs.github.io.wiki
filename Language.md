@@ -108,7 +108,6 @@ Similar to set, but accepts multiple values, appending them to a flag.
 ### `ifeq [flag] [value]` and `ifneq [flag] [value]`
 
 Check a flag's value to define if a block should be compiled or not.
-Note that browsers currently ignore this pragma and compile everything, regardless of the flags' values.
 
 ```js
 // platform is defined in std.js
