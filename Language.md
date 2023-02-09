@@ -63,6 +63,8 @@ if (expr) {
   debug(expr2, "is true");
 else debug("all false");
 
+debug(expr ? "expr is true" : "expr is false");
+
 let arr = new Array(5); // create an array with 5 elements
 
 for (let i = 0; i < arr.length; ++i) // C-style for
@@ -173,7 +175,6 @@ once. The same applies to arrays.
 - `for (v in someObject)` - would be pretty inefficient. We do have `for (v of someArray)`, though.
 - `import` use `"include /path/to/file.js";` instead.
 - `class C { property = 1; }` - Use a constructor to define properties for now. Private properties currently not supported.
-- `a = b ? c : d`
 - `a = b?.c`
 - `switch(value)`
 
