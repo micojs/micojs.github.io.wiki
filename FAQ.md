@@ -31,10 +31,11 @@ render() {
 
 Create a new project, then drag-and-drop the zip into the file list.
 
-# Functions like `array.push()` don't work on hardware! Is this a bug?
+# `array.push()` doesn't work! Is this a bug?
 
 No, this is not a bug. Arrays only have `array.length` and `array.indexOf()` at the moment.
 Methods that modify the size of the array (`push`, `pop`, `slice`, etc) will not be implemented
-since changing an array's size would be extremely expensive.
+since changing an array's size would be extremely expensive. 
+When you create an array, specify the maximum size you'll need: `const arr = new Array(10);`
 
 Similarly, strings only have `string.length` and `string.charCodeAt(index)`.
