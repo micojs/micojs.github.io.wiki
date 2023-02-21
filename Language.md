@@ -183,4 +183,4 @@ once. The same applies to arrays.
 - `try{ ... } catch(error){}` - shouldn't be needed, MCUs typically abort on exceptions.
 - `async` and `await`, shouldn't be needed.
 - coroutines - shouldn't be needed.
-- Browser-compatible API (Math.*, console.*, Array.*, Object.*, etc.) - inefficient on MCUs.
+- Browser-compatible API (`Math.*, console.*, Array.*, Object.*,` etc.) - inefficient on MCUs.
