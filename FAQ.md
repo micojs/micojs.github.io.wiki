@@ -31,3 +31,10 @@ render() {
 
 Create a new project, then drag-and-drop the zip into the file list.
 
+# Functions like `array.push()` don't work on hardware! Is this a bug?
+
+No, this is not a bug. Arrays only have `array.length` and `array.indexOf()` at the moment.
+Methods that modify the size of the array (`push`, `pop`, `slice`, etc) will not be implemented
+since changing an array's size would be extremely expensive.
+
+Similarly, strings only have `string.length` and `string.charCodeAt(index)`.
