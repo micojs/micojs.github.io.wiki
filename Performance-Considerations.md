@@ -40,23 +40,32 @@ function update() {
 
 # Object-Oriented Programming
 
-As of this writing, the compiler's main focus has been correctness, not maximum optimization.
-Due to this, accessing an object's properties always incurs a hashmap lookup. Generally this isn't terrible, but it can become a bottleneck with complex code in a loop. 
-For this reason, it currently might make sense to cache object properties as local variables:
+The compiler currently optimizes accessing properties using `this`. It is better to use `this.x` multiple times throughout a function than to copy it into a local variable.
+
+However, accessing other objects' properties is not optimized.
+
+Instead of something like this:
 
 ```js
-method() {
-  let x = this.x;
-  let y = this.y;
-  for (let i = 0; i < 200; ++i) {
-    // do stuff with x and y
+for (let i = 0; i < 10; ++i) {
+  if (bobs[i]) {
+    bobs[i].something();
+    bobs[i].otherthing();
   }
-  this.x = x;
-  this.y = y;
 }
 ```
 
-This optimization will be done automatically by the compiler in the future.
+It is better to use a temporary variable:
+
+```js
+for (let i = 0; i < 10; ++i) {
+  const bob = bobs[i];
+  if (bob) {
+    bob.something();
+    bob.otherthing();
+  }
+}
+```
 
 # Graphics Engine
 
