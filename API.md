@@ -1,3 +1,14 @@
+# Not implemented
+
+MicoJS aims to implement the JavaScript *language* on microcontrollers, *not* the browser API.
+As such, none of the functions and objects you'd find in the Browser or Node.js are present.
+This means there is no `Math`, `Uint_Array`, and certainly no `navigator`.
+It also means that arrays, strings and objects don't have the expected built-ins like `splice`, `charAt`, or `propertyIsEnumerable`.
+
+At the moment, arrays only have a `length` property and an `indexOf(needle)` method.
+Strings only have `length` and a `charCodeAt(index)` method.
+Objects have no built-in methods.
+
 # Functions
 
 ## `debug(...args):void;`
