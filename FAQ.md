@@ -39,3 +39,26 @@ since changing an array's size would be extremely expensive.
 When you create an array, specify the maximum size you'll need: `const arr = new Array(10);`
 
 Similarly, strings only have `string.length` and `string.charCodeAt(index)`.
+
+# How do I get my game onto my device using Chrome/Edge/Opera?
+
+Flashing hardware directly is not supported on the Pokitto and PicoSystem.
+
+For the ESPboy, 32Blit and Gamebuino Meta:
+- Plug the device into your PC's USB port, preferably without using a USB hub.
+- Turn the device on
+- Select the corresponding device in the left-hand pane of the IDE
+- Click "Build" wait for it to finish building
+- You should see a pop-up with the options "Cancel", "Flash", and "Save"
+- Click Flash
+- You should see one or more pop-ups asking which device you want to flash.
+- Select the device you want to flash:
+  - For the ESPboy, select USB2-Serial.
+  - For the 32Blit, select 32Blit CDC.
+  - For the Gamebuino Meta, select Arduino Zero, then select Genuino Zero.
+- Wait for flashing to complete.
+
+# Why don't I see the flash pop-up after I click build?
+
+This feature is currently only supported on the ESPboy, Gamebuino Meta, and 32Blit.
+If you're trying to flash one of these devices and you still don't see the pop-up, then your browser probably does not support webserial. See [caniuse](https://caniuse.com/mdn-api_serial).
