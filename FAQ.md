@@ -40,11 +40,12 @@ When you create an array, specify the maximum size you'll need: `const arr = new
 
 Similarly, strings only have `string.length` and `string.charCodeAt(index)`.
 
-# How do I get my game onto my device using Chrome/Edge/Opera?
+# How do I get my game onto my device?
 
-Flashing hardware directly is not supported on the Pokitto and PicoSystem.
+Flashing hardware directly is not supported on the Pokitto and PicoSystem, so it must be done manually.
 
 For the ESPboy, 32Blit and Gamebuino Meta:
+- Make sure your browser supports webserial: [caniuse](https://caniuse.com/mdn-api_serial)
 - Plug the device into your PC's USB port, preferably without using a USB hub.
 - Turn the device on
 - Select the corresponding device in the left-hand pane of the IDE
