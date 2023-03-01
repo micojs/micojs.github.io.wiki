@@ -49,10 +49,10 @@ For the ESPboy, 32Blit and Gamebuino Meta:
 - Plug the device into your PC's USB port, preferably without using a USB hub.
 - Turn the device on
 - Select the corresponding device in the left-hand pane of the IDE
-- Click "Build" wait for it to finish building
+- Click "Build" and wait for it to finish building
 - You should see a pop-up with the options "Cancel", "Flash", and "Save"
 - Click Flash
-- You should see one or more pop-ups asking which device you want to flash.
+- You should see a pop-up asking which device you want to flash.
 - Select the device you want to flash:
   - For the ESPboy, select USB2-Serial.
   - For the 32Blit, select 32Blit CDC.
