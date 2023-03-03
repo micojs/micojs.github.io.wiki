@@ -41,3 +41,4 @@ To render render the tilemap:
 - There is currently no way to move the camera.
 - Loading maps/textures from SD
 - Support for mirrored/flipped tiles
+- Animated tiles
