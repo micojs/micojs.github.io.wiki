@@ -91,6 +91,9 @@ Objects have no built-in methods.
 ## `rect(x:number, y:number, width:number, height:number):void;`
  - Fills a rectangle on the screen using the current pen color.
 
+## `setTileMap(map:TileMapResource):void;`
+ - Sets the current tilemap.
+
 ## `setTexture(texture:ImageResource):void;`
  - Sets the texture to be used by the image() function.
 
