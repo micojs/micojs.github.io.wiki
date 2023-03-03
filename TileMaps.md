@@ -30,5 +30,7 @@ To import the tilemap to MicoJS:
 - Drag-and-drop the saved tmj and its images into the file list of a MicoJS project
 - A corresponding resource will be created for each tmj file (eg, Level-1.tmj will become R.Level1).
 
+# MicoJS
+
 To render render the tilemap:
 - call `setTileMap(R.Level1);`
