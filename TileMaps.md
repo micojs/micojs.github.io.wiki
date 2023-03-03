@@ -40,3 +40,4 @@ To render render the tilemap:
 - Tile properties are currently saved, but there is no API to access them yet.
 - There is currently no way to move the camera.
 - Loading maps/textures from SD
+- Support for mirrored/flipped tiles
