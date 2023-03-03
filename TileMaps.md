@@ -34,3 +34,9 @@ To import the tilemap to MicoJS:
 
 To render render the tilemap:
 - call `setTileMap(R.Level1);`
+
+# Planned Features
+
+- Tile properties are currently saved, but there is no API to access them yet.
+- There is currently no way to move the camera.
+- Loading maps/textures from SD
