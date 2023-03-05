@@ -35,6 +35,9 @@ To import the tilemap to MicoJS:
 To render render the tilemap:
 - call `setTileMap(R.Level1);`
 
+To stop rendering the tilemap:
+- call `setTileMap(null);`
+
 To scroll around the map, set the `CAMERA_X` and `CAMERA_Y` variables:
 - `CAMERA_X = 10; // move view 10 pixels to the right (tilemap moves 10 pixels left)`
 
