@@ -94,6 +94,11 @@ Objects have no built-in methods.
 ## `setTileMap(map:TileMapResource):void;`
  - Sets the current tilemap.
 
+## `getTileProperty(x:number, y:number, property:String):number;`
+ - Returns the value of the property of the tile under the given coordinates.
+ - X and Y should be in pixel (not tile) coordinates
+ - Always returns an integer. If the property is not found, returns zero.
+
 ## `setTexture(texture:ImageResource):void;`
  - Sets the texture to be used by the image() function.
 
