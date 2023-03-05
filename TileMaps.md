@@ -38,6 +38,9 @@ To render render the tilemap:
 To scroll around the map, set the `CAMERA_X` and `CAMERA_Y` variables:
 - `CAMERA_X = 10; // move view 10 pixels to the right (tilemap moves 10 pixels left)`
 
+To read a tile's custom properties, use:
+- `const propertyValue = getTileProperty(pixelX, pixelY, "propertyName");`
+
 # Planned Features
 
 - Tile properties are currently saved, but there is no API to access them yet.
