@@ -96,7 +96,8 @@ Objects have no built-in methods.
 
 ## `getTileProperty(x:number, y:number, property:String):number;`
  - Returns the value of the property of the tile under the given coordinates.
- - X and Y should be in pixel (not tile) coordinates
+ - X and Y should be in pixel (not tile) coordinates.
+ - Takes the current CAMERA_X and CAMERA_Y offset into consideration.
  - Always returns an integer. If the property is not found, returns zero.
 
 ## `setTexture(texture:ImageResource):void;`
