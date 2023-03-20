@@ -6,14 +6,7 @@ MicoJS, short for MIcroCOntroller JavaScript, is a language and API that support
 
 ## Available platforms:
 
-### PicoSystem
-- new platform, needs optimization, might not be very stable.
-- 240x240, 256-color graphics with sprite rotation and scaling support.
-- LED control with setLED.
-- Game speed control with setFPS.
-
 ### 32Blit
-- new platform, needs optimization, might not be very stable.
 - 320x240, 256-color graphics with sprite rotation and scaling support.
 - LED control with setLED.
 - Game speed control with setFPS.
@@ -28,9 +21,19 @@ MicoJS, short for MIcroCOntroller JavaScript, is a language and API that support
 - LED control with setLED. 
 - Game speed control with setFPS.
 
+### Galactic Unicorn
+- 53x11, 256-color graphics with sprite rotation and scaling support.
+- No extra LED.
+- Game speed control with setFPS.
+
 ### Gamebuino META
 - 160x128, 256-color graphics with sprite rotation and scaling support.
 - LED control not implemented yet.
+- Game speed control with setFPS.
+
+### PicoSystem
+- 240x240, 256-color graphics with sprite rotation and scaling support.
+- LED control with setLED.
 - Game speed control with setFPS.
 
 ### Pokitto
