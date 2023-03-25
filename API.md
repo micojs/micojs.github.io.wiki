@@ -100,6 +100,11 @@ Objects have no built-in methods.
  - Takes the current CAMERA_X and CAMERA_Y offset into consideration.
  - Always returns an integer. If the property is not found, returns zero.
 
+## `scanTileMap(filter:object, callback:function):void;`
+ - Tests every tile in the tilemap to see if it matches the given filter.
+ - Calls `callback(x, y)` for every tile that matches.
+ - x and y are in pixel coordinates for the middle of each tile, taking CAMERA_X/Y into account.
+
 ## `setTexture(texture:ImageResource):void;`
  - Sets the texture to be used by the image() function.
 
