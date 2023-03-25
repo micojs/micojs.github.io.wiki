@@ -8,12 +8,13 @@ They are also much faster than using sprites.
 
 Not all Tiled settings are compatible with MicoJS.
 When creating a new map, ensure that:
-- Orientation is set to "**Orthogonal**"
-- Tile layer format is set to "**CSV**"
-- Tile render order is set to "**Right Down**"
-- Map size is "**Fixed**"
-- The map can have multiple Tile layers
-- The map can have a single Object layer to define at what depth sprites (image/text/rect) should be drawn
+- Orientation is set to "**Orthogonal**".
+- Tile layer format is set to "**CSV**".
+- Tile render order is set to "**Right Down**".
+- Map size is "**Fixed**".
+- The map can have multiple Tile layers.
+- The map can have a single Object layer to define at what depth sprites (image/text/rect) should be drawn.
+- Layers that are hidden (visible == false) will not be exported, but their tile properties will be preserved in layer zero.
 
 When you add a Tileset, ensure that:
 - Put the tileset images in the same folder as the tilemap tmx
@@ -43,6 +44,9 @@ To scroll around the map, set the `CAMERA_X` and `CAMERA_Y` variables:
 
 To read a tile's custom properties, use:
 - `const propertyValue = getTileProperty(pixelX, pixelY, "propertyName");`
+
+To find all tiles where the properties match certain values, use:
+- `scanTileMap({propertyA:valueA, propertyB:valueB}, (x, y) => { /* do something for tile at x/y */ });`
 
 # Planned Features
 
