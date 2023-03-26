@@ -54,7 +54,7 @@ The old style should be avoided.
 
 ## Flow control
 
-Except for `for (key in object) {...}`, use standard JS syntax:
+Use standard JS syntax:
 
 ```js
 if (expr) {
@@ -72,6 +72,9 @@ for (let i = 0; i < arr.length; ++i) // C-style for
 
 for (let value of arr)
   debug(value); // prints 0, 2, 4, 6, 8, 10
+
+for (let key in {min, max, clamp})
+  debug(key); // prints min, max, and clamp
 
 label: for(let i = 0; i < 100; ++i) {
   for (let j = 0; j < 100; ++j) {
@@ -161,18 +164,13 @@ debug(getRandomNumber());
 While the goal is to support as much of standard JS as possible, the priority is lower for features
 that would be particularly inefficient on microcontrollers with limited memory.
 
-An example of this is `for(v in obj)`. Object keys are stored as small raw buffers, but iterating
-through them would require instantiating a proper string object. At the moment, each iteration of the
-loop would instance a new object, which would be really slow.
-
-Another example is that objects' sizes are currently fixed. Dynamically adding new properties to an
+An example is that objects' sizes are currently fixed. Dynamically adding new properties to an
 object would require relocating that object once it becomes full. Support will be added for this
 in the future, but for now it is best to create objects with all of the necessary properties at
 once. The same applies to arrays.
 
 ## Planned features
 
-- `for (v in someObject)` - would be pretty inefficient. We do have `for (v of someArray)`, though.
 - `import` use `"include /path/to/file.js";` instead.
 - `class C { property = 1; }` - Use a constructor to define properties for now. Private properties currently not supported.
 - `a = b?.c`
