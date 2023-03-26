@@ -56,6 +56,9 @@ Objects have no built-in methods.
 ## `tan(angle:number):number;`
  - Returns the arc tangent of angle, given in radians
 
+## `clamp(value, min, max):number;`
+ - Returns value restricted to the range defined by min and max, inclusive.
+
 ## `min(...value):number;`
  - Returns the lowest of the given values
 
