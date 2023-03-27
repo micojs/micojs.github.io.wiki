@@ -45,6 +45,9 @@ To scroll around the map, set the `CAMERA_X` and `CAMERA_Y` variables:
 To read a tile's custom properties, use:
 - `const propertyValue = getTileProperty(pixelX, pixelY, "propertyName");`
 
+The getTileProperty function always returns an int. If the value is a string, getTileProperty will return the hash of that string:
+- `const isWall = getTileProperty(x, y, 'type') == hash('wall');`
+
 To find all tiles where the properties match certain values, use:
 - `scanTileMap({propertyA:valueA, propertyB:valueB}, (x, y) => { /* do something for tile at x/y */ });`
 
