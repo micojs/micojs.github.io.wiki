@@ -29,6 +29,9 @@ Objects have no built-in methods.
 ## `rand(min:number, max:number, ignored:any):number;`
  - Returns an integer value between min (inclusive) and max (exclusive)
 
+## `hash(str:string):number;`
+ - Returns a 32-bit hash of the given string
+
 ## `abs(value:number):number;`
  - Returns the absolute value of value
 
