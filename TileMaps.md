@@ -25,7 +25,7 @@ When you add a Tileset, ensure that:
 - Tile width and height match the map's tile width and height
 
 To import the tilemap to MicoJS:
-- Select "File" then "Export"
+- Select "Export" in the "File" menu
 - Select "JSON map files (*.tmj *.json)"
 - Save the file with a **tmj extension**
 - Drag-and-drop the saved tmj and its images into the file list of a MicoJS project
