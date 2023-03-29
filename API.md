@@ -32,6 +32,9 @@ Objects have no built-in methods.
 ## `hash(str:string):number;`
  - Returns a 32-bit hash of the given string
 
+## `sign(value:number):number;`
+ - Returns the sign of the value (-1, 0 or 1, for negative, 0, or positive values respectively)
+
 ## `abs(value:number):number;`
  - Returns the absolute value of value
 
