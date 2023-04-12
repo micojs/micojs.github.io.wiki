@@ -63,3 +63,11 @@ For the ESPboy, 32Blit and Gamebuino Meta:
 
 This feature is currently only supported on the ESPboy, Gamebuino Meta, and 32Blit.
 If you're trying to flash one of these devices and you still don't see the pop-up, then your browser probably does not support webserial. See [caniuse](https://caniuse.com/mdn-api_serial).
+
+# How do I detect what is causing a slowdown or check memory use?
+
+The following pragma enables printing some statistics, though it is not supported on all platforms:
+
+`"push header-cpp #define ENABLE_PROFILER 1";`
+
+With it you can see the heap size, FPS and the name of a function sampled by the profiler. Functions that appear often are more likely to be your performance bottleneck.
