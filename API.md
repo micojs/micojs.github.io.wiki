@@ -5,8 +5,8 @@ As such, none of the functions and objects you'd find in the Browser or Node.js 
 This means there is no `Math`, `Uint_Array`, and certainly no `navigator`.
 It also means that arrays, strings and objects don't have the expected built-ins like `splice`, `charAt`, or `propertyIsEnumerable`.
 
-At the moment, arrays only have a `length` property and an `indexOf(needle)` method.
-Strings only have `length` and a `charCodeAt(index)` method.
+At the moment, arrays only have a `length` property, an `indexOf(needle)` and a `fill(value)` method.
+Strings only have `length` and a `charCodeAt(index)` method. Strings support the `[]` operator, for extracting a single character.
 Objects have no built-in methods.
 
 # Functions
