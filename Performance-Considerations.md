@@ -75,8 +75,6 @@ In order to be able to display full-resolution 256-color graphics on devices tha
 
 This has a few important implications.
 
-- While it is common to skip clearing the framebuffer, here it is essential to call `clear()` every frame. Otherwise the command list would grow indefinitely and eventually cause a crash when the device runs out of memory.
-
 - since each `text`/`rect`/`image` call adds a command to the list, it is better to have fewer but larger commands (think concatenating your strings together and calling `text` once) than multiple smaller ones (calling `text` multiple times).
 
 - This is the reason why there isn't a `pixel` function. Not only would it be uselessly slow, it would likely run out of memory easily.
