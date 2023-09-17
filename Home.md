@@ -40,3 +40,8 @@ MicoJS, short for MIcroCOntroller JavaScript, is a language and API that support
 - 220x176, 256-color graphics with sprite rotation and scaling support.
 - No LED.
 - Game speed control with setFPS.
+
+### Nintendo 3DS
+- 400x240, 256-color graphics with sprite rotation and scaling support.
+- No LED.
+- Game speed control with setFPS.
