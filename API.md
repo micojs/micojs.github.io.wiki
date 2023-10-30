@@ -156,6 +156,9 @@ Objects have no built-in methods.
 ## `text(message:string, x?:number, y?:number):void;`
  - Draws text onto the screen.
 
+## `sound(audio:AudioResource, volume?:number, speed?:number):void;`
+ - Plays a sound file at the specified volume and speed. The default volume and speed is 1.
+
 # Global variables
 
 ## `UP:boolean;`
