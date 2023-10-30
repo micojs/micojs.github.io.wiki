@@ -9,39 +9,39 @@ MicoJS, short for MIcroCOntroller JavaScript, is a language and API that support
 ### 32Blit
 - 320x240, 256-color graphics with sprite rotation and scaling support.
 - LED control with setLED.
-- Game speed control with setFPS.
+- No Audio.
 
 ### Browser
 - High-resolution 256-color graphics with sprite rotation and scaling support. 
 - No LED.
-- Game speed control with setFPS.
+- Audio support.
 
 ### ESPboy
 - 128x128, 256-color graphics with sprite rotation and scaling support. 
 - LED control with setLED. 
-- Game speed control with setFPS.
+- Audio support but still needs work to sound better.
 
 ### Galactic Unicorn
 - 53x11, 256-color graphics with sprite rotation and scaling support.
 - No extra LED.
-- Game speed control with setFPS.
+- No Audio.
 
 ### Gamebuino META
 - 160x128, 256-color graphics with sprite rotation and scaling support.
 - LED control not implemented yet.
-- Game speed control with setFPS.
+- Audio support.
 
 ### PicoSystem
 - 240x240, 256-color graphics with sprite rotation and scaling support.
 - LED control with setLED.
-- Game speed control with setFPS.
+- No Audio.
 
 ### Pokitto
 - 220x176, 256-color graphics with sprite rotation and scaling support.
 - No LED.
-- Game speed control with setFPS.
+- Audio support.
 
 ### Nintendo 3DS
 - 400x240, 256-color graphics with sprite rotation and scaling support.
 - No LED.
-- Game speed control with setFPS.
+- No Audio.
