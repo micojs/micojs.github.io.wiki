@@ -9,7 +9,7 @@ MicoJS, short for MIcroCOntroller JavaScript, is a language and API that support
 ### 32Blit
 - 320x240, 256-color graphics with sprite rotation and scaling support.
 - LED control with setLED.
-- No Audio.
+- Audio support.
 
 ### Browser
 - High-resolution 256-color graphics with sprite rotation and scaling support. 
@@ -24,7 +24,7 @@ MicoJS, short for MIcroCOntroller JavaScript, is a language and API that support
 ### Galactic Unicorn
 - 53x11, 256-color graphics with sprite rotation and scaling support.
 - No extra LED.
-- No Audio.
+- Audio support.
 
 ### Gamebuino META
 - 160x128, 256-color graphics with sprite rotation and scaling support.
