@@ -34,7 +34,7 @@ MicoJS, short for MIcroCOntroller JavaScript, is a language and API that support
 ### PicoSystem
 - 240x240, 256-color graphics with sprite rotation and scaling support.
 - LED control with setLED.
-- No Audio.
+- Audio supported, but is barely audible at all because of the piezo.
 
 ### Pokitto
 - 220x176, 256-color graphics with sprite rotation and scaling support.
