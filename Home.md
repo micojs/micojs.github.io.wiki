@@ -36,6 +36,11 @@ MicoJS, short for MIcroCOntroller JavaScript, is a language and API that support
 - LED control with setLED.
 - Audio supported, but is barely audible at all because of the piezo.
 
+### PicoVision
+- 360x200, 256-color graphics with sprite rotation and scaling support.
+- No LED control. Button mapping: A=A, X=LEFT, Y=RIGHT, BOOTSEL=B.
+- Audio support not yet implemented.
+
 ### Pokitto
 - 220x176, 256-color graphics with sprite rotation and scaling support.
 - No LED.
